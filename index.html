@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JudgeOne App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Envio para Avaliação - JudgeOne</h1>
+
+    <form id="judgeone-form">
+      <label for="nome">🎵 Nome da Peça</label>
+      <input type="text" id="nome" name="nome" required />
+
+      <label for="banda">🎺 Nome do Grupo/Banda</label>
+      <input type="text" id="banda" name="banda" required />
+
+      <label for="tipo">🧠 Tipo de Avaliação</label>
+      <select id="tipo" name="tipo" required>
+        <option value="">Selecione</option>
+        <option value="partitura">Por Partitura</option>
+        <option value="comparacao">Por Comparação</option>
+      </select>
+
+      <label for="link">📎 Link da Gravação (YouTube ou áudio)</label>
+      <input type="url" id="link" name="link" required />
+
+      <label for="partitura">📄 Anexar Partitura (PDF)</label>
+      <input type="file" id="partitura" name="partitura" accept=".pdf" />
+
+      <label for="referencia">🎧 Link da Performance de Referência</label>
+      <input type="url" id="referencia" name="referencia" />
+
+      <label for="idioma">🌐 Idioma da Resposta</label>
+      <select id="idioma" name="idioma" required>
+        <option value="pt">Português</option>
+        <option value="en">Inglês</option>
+        <option value="es">Espanhol</option>
+      </select>
+
+      <button type="submit">🚀 Enviar para Avaliação</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
